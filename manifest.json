@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "youtube reverse playlist",
+  "version": "1.0",
+  "description": "reverse playlist with a button",
+  "action": {
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
